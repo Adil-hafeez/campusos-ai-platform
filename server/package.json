@@ -1,0 +1,20 @@
+{
+  "name": "campusos-api",
+  "version": "1.0.0",
+  "description": "Secure Node.js + Express backend with SQLite database for CampusOS AI Portal",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
